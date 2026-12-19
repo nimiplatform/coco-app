@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="cocoBg" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9333ea" />
+      <stop offset="52%" stop-color="#6d28d9" />
+      <stop offset="100%" stop-color="#4338ca" />
+    </linearGradient>
+    <linearGradient id="cocoRing" x1="16" y1="14" x2="46" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e879f9" />
+      <stop offset="55%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#67e8f9" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#cocoBg)" />
+  <circle cx="29" cy="29" r="14" stroke="url(#cocoRing)" stroke-width="4.5" />
+  <circle cx="29" cy="29" r="5" fill="#ffffff" fill-opacity="0.92" />
+  <path d="M39.5 39.5L49 49" stroke="#e0e7ff" stroke-width="4.5" stroke-linecap="round" />
+  <path d="M46 15L47.6 18.4L51 20L47.6 21.6L46 25L44.4 21.6L41 20L44.4 18.4L46 15Z" fill="#67e8f9" />
+</svg>

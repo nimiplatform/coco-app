@@ -1,0 +1,78 @@
+schema_version: 2
+manifest_role: submitted-input
+profile: standalone
+app_id: io.github.nimiplatform.coco-app
+public_slug: coco-app
+carriers:
+  - managed-web
+  - web
+routing_mode: spa
+surface_tone: auto
+access_mode: guest-preview
+locales:
+  en:
+    display_name: Coco AI
+    summary: Bilingual local semantic and federated search hub with client-side BM25 + TF-IDF hybrid retrieval across local notes, bookmarks, code snippets, PDF/docs, and team wiki connectors, .coco-index.json portability, and an on-demand AI Federated Answer Synthesizer.
+  zh:
+    display_name: Coco AI 本地联邦语义搜索
+    summary: 双语本地语义与联邦搜索工作台，内置端侧 BM25 + TF-IDF 混合检索引擎，统一搜索本地笔记、书签剪藏、代码片段、文档索引与团队维基，支持 .coco-index.json 导入导出与按需 AI 聚合问答合成。
+app_access:
+  - runtime.consume
+  - integration.provide
+ai_slots:
+  - slot_id: search_synthesizer
+    capability_contract: text.generate
+    label: AI Federated Answer Synthesizer
+    description: Synthesizes grounded answers with inline citations from top BM25 + TF-IDF retrieved local documents on demand and saves structured research briefs back into your local index.
+    required: false
+remote_access:
+  mode: direct
+storage_policy:
+  kind: nimi-mediated-default
+build:
+  output_dir: dist/renderer
+  build_command: pnpm run build
+  test_command: pnpm run test:app
+  targets:
+    desktop-universal:
+      payload_path: dist/renderer
+      runtime_entry: payload/index.html
+      build_command: pnpm run build
+    web:
+      payload_path: dist-web
+      runtime_entry: payload/index.html
+      build_command: pnpm run build:web
+local_development:
+  electron:
+    renderer_origin: http://127.0.0.1:4526
+  web:
+    command: pnpm run dev:web
+    local_port: 4526
+safety_profile:
+  intended_audience: general
+  content_descriptors: []
+  ai:
+    direct_interaction: true
+    interaction_notice: present
+    risk_features: []
+    subject_notice: not-applicable
+    outputs:
+      - modality: text
+        exposure: exportable
+        publication_control: not-applicable
+        in_product_notice: present
+        export_visible_marking: absent
+        machine_readable_marking: absent
+  data_practices:
+    publisher_direct_external_network: false
+    telemetry: []
+    third_party_account: none
+    user_content_sharing: none
+    commercial_features: []
+    sensitive_data_categories: []
+  high_impact_decision_uses: []
+metadata:
+  icon: assets/icon.png
+  author: INFINI Labs & INFINI LIMITED; Nimi adaptation contributors
+  homepage_url: https://github.com/nimiplatform/coco-app
+  support_url: https://github.com/nimiplatform/coco-app/issues

@@ -1,16 +1,15 @@
-import ReactDOM from "react-dom/client";
-import { RouterProvider } from "react-router-dom";
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import './styles.css';
+import { App } from './App';
 
-import platformAdapter from "@/utils/platformAdapter";
-import { router } from "./routes/index";
-import { routerWeb } from "./routes/web";
-import "./i18n";
-import '@/utils/global-logger';
+const rootEl = document.getElementById('root');
+if (!rootEl) {
+  throw new Error('Missing #root container');
+}
 
-import "./main.css";
-
-const isTauri = platformAdapter.isTauri();
-
-ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
-  <RouterProvider router={isTauri ? router : routerWeb} />
+createRoot(rootEl).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
 );

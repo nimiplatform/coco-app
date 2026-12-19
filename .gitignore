@@ -1,32 +1,19 @@
-# Logs
-logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
+# Dependencies
+node_modules/
 
-node_modules
-dist
-dist-ssr
-*.local
-out
-src/components/web
-SearchChatDemo/
-web.md
+# Build outputs
+dist/
+dist-web/
+.vite/
+*.tsbuildinfo
 
-# Editor directories and files
-# .vscode/*
-# !.vscode/extensions.json
-# !.vscode/settings.json
-.idea
+# Nimi local verification & pack outputs
+.nimi/local/
+*.nimiapp
+
+# Local environment & editor artifacts
+.env.local
+.env.*.local
 .DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
-.env
-
-.trae
+Thumbs.db
+*.log
