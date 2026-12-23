@@ -1,19 +1,16 @@
-# Dependencies
+# Dependencies & build outputs
 node_modules/
-
-# Build outputs
 dist/
 dist-web/
+dist-electron/
+dist-electron-package/
 .vite/
-*.tsbuildinfo
-
-# Nimi local verification & pack outputs
-.nimi/local/
+**/.vite/
 *.nimiapp
+.nimi/local/
+coverage/
 
-# Local environment & editor artifacts
-.env.local
-.env.*.local
+# Environment & local OS artifacts
+.env*
 .DS_Store
 Thumbs.db
-*.log

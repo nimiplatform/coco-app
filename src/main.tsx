@@ -1,15 +1,17 @@
+import './nimi/inject-bootstrap';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import './styles.css';
 import { App } from './App';
+import { initNimiShellForNativeRenderer } from './nimi/shell-bootstrap';
+import './styles.css';
+
+initNimiShellForNativeRenderer();
 
 const rootEl = document.getElementById('root');
-if (!rootEl) {
-  throw new Error('Missing #root container');
+if (rootEl) {
+  createRoot(rootEl).render(
+    <StrictMode>
+      <App />
+    </StrictMode>,
+  );
 }
-
-createRoot(rootEl).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
-);
