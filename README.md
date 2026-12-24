@@ -1,3 +1,9 @@
+> **Independent Nimi adaptation** of [infinilabs/coco-app](https://github.com/infinilabs/coco-app)
+>
+> Nimi maintains this unofficial fork. No upstream endorsement is implied. [Report issues with this version to Nimi](https://github.com/nimiplatform/nimi/issues).
+>
+> Upstream maintainers are welcome to take over the integration. We honor requests to remove it even when the license allows continued use. [Adaptation policy](https://github.com/nimiplatform/nimi/blob/main/OPEN_SOURCE_ADAPTATIONS.md) · [ecosystem@nimi.ai](mailto:ecosystem@nimi.ai)
+
 # Coco AI — Nimi v2 Local Semantic & Federated Search Hub
 
 Local-first bilingual (`EN`/`ZH`) semantic and federated search workspace adapted from [infinilabs/coco-app](https://github.com/infinilabs/coco-app) for Nimi v2 (`managed-web` + `web`).

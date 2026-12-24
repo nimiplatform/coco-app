@@ -20,4 +20,4 @@ Connect Nimi Desktop directly to your self-hosted `infinilabs/coco-server` enter
 - All `coco-server` HTTP requests are proxied through the Electron main process strictly to your configured server origin with SSRF protection and credential stripping.
 - Signing out or revoking your Nimi session immediately clears stored tokens and resets the account-scoped renderer.
 - This companion does not run a local Easysearch cluster or OS-wide global Spotlight hotkey.
-- Report issues at <https://github.com/nimiplatform/coco-app/issues>.
+- Report issues at [Nimi Issues](https://github.com/nimiplatform/nimi/issues).
